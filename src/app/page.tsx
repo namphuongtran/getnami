@@ -60,7 +60,7 @@ export default function HomePage() {
       <Section
         id="roadmap"
         eyebrow="Roadmap"
-        title="Built in public, milestone by milestone"
+        title="Built milestone by milestone"
         description="The core token server is built and tested. Users, MFA and passkeys are being built now."
       >
         <RoadmapTimeline />

@@ -1,3 +1,5 @@
+import { site } from "@/lib/site";
+
 export interface Plan {
   name: string;
   price: string;
@@ -19,7 +21,7 @@ export const plans: Plan[] = [
       "Unlimited users, tenants and clients",
       "Multi-tenancy, key management and audit",
       "No license keys, no production gates",
-      "Community support on GitHub",
+      site.repoPublic ? "Community support on GitHub" : "Community support on GitHub, once the source opens",
     ],
     cta: { label: "Get early access", kind: "secondary" },
   },
