@@ -40,7 +40,7 @@ export default function FeaturesPage() {
             Every feature, <span className="text-gradient">with its real status</span>
           </>
         }
-        lead="Nami is built in public, so this catalogue tells you exactly what you can use today, what is being built right now and what is planned."
+        lead="Nami is pre-alpha, so this catalogue tells you exactly what is built and tested, what is being built right now and what is planned."
       >
         <div className="mt-8 flex flex-wrap items-center gap-3 text-sm text-fg-muted">
           <StatusBadge status="available" size="md" /> built and tested

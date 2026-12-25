@@ -12,7 +12,7 @@ export function AnnouncementBar() {
       >
         <span className="shrink-0 rounded-full bg-wip-bg px-2 py-0.5 font-medium whitespace-nowrap text-wip">{site.stage}</span>
         <span>
-          Built in public. The core token server is done; users, MFA and passkeys are in progress.
+          {site.repoPublic ? "Built in public." : "Source opens later."} The core token server is done; users, MFA and passkeys are in progress.
         </span>
         <ArrowRight aria-hidden className="size-3.5 transition-transform group-hover:translate-x-0.5" />
       </Link>

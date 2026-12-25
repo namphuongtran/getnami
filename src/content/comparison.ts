@@ -1,3 +1,5 @@
+import { site } from "@/lib/site";
+
 // Generic categories only. Never name a specific product or vendor here.
 export type Cell = "yes" | "no" | "partial" | { text: string; tone?: "yes" | "no" | "partial" };
 
@@ -26,7 +28,7 @@ export const rows: { label: string; cells: Record<ColumnKey, Cell> }[] = [
   },
   {
     label: "Source code you can read and fork",
-    cells: { nami: "yes", commercial: { text: "Varies", tone: "partial" }, idaas: "no", diy: "yes" },
+    cells: { nami: site.repoPublic ? "yes" : { text: "Opens later", tone: "partial" }, commercial: { text: "Varies", tone: "partial" }, idaas: "no", diy: "yes" },
   },
   {
     label: "Runs in your own infrastructure",

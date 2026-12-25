@@ -42,7 +42,7 @@ builder.Services.AddNamiIdentity(_ => { })
 
 ### Status
 
-Nami is **pre-alpha and built in public**. Milestone M1 (the core token server) is built and covered by 1,022 automated tests. M2 (users, MFA, passkeys, login UI, quickstart) is in progress. The site labels every feature as **Available**, **In progress** or **Roadmap**, checked against the source; see [the roadmap](https://getnami.dev/roadmap/).
+Nami is **pre-alpha, and its source is not public yet**. Milestone M1 (the core token server) is built and covered by 1,022 automated tests. M2 (users, MFA, passkeys, login UI, quickstart) is in progress. The site labels every feature as **Available**, **In progress** or **Roadmap**, checked against the source; see [the roadmap](https://getnami.dev/roadmap/).
 
 ---
 

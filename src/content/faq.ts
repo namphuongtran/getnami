@@ -1,3 +1,5 @@
+import { site } from "@/lib/site";
+
 export interface FaqItem {
   question: string;
   answer: string;
@@ -15,7 +17,7 @@ export const faq: FaqItem[] = [
   {
     question: "Can I run Nami in production today?",
     answer:
-      "Not yet. Nami is pre-alpha and built in public. The core token server (milestone M1) is built and covered by more than a thousand automated tests; users, MFA and passkeys are being built now. The roadmap page shows exactly what is available, in progress and planned.",
+      `Not yet. Nami is pre-alpha${site.repoPublic ? " and built in public" : ", and its source is not public yet"}. The core token server (milestone M1) is built and covered by more than a thousand automated tests; users, MFA and passkeys are being built now. The roadmap page shows exactly what is available, in progress and planned.`,
     top: true,
   },
   {

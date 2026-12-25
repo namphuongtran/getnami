@@ -25,7 +25,7 @@ export const pages = {
     title: "Nami: the open-source identity provider for .NET",
     description: site.description,
     eyebrow: "Open-source identity for .NET",
-    updated: "2026-10-09",
+    updated: "2026-12-25",
     priority: 1,
   },
   features: {
@@ -36,7 +36,7 @@ export const pages = {
     description:
       "Every Nami capability with its real status: OAuth 2.0 and OpenID Connect flows, multi-tenancy, keys, MFA and passkeys, admin, audit and privacy.",
     eyebrow: "Feature catalogue",
-    updated: "2026-10-09",
+    updated: "2026-12-25",
     priority: 0.9,
   },
   dotnet: {
@@ -68,8 +68,8 @@ export const pages = {
     title: "Roadmap: from core protocol to OpenID certification",
     description:
       "Where Nami stands today and what ships next: five milestones from the core token server through MFA, key rotation, admin and certification.",
-    eyebrow: "Built in public",
-    updated: "2026-10-09",
+    eyebrow: "Milestone by milestone",
+    updated: "2026-12-25",
     priority: 0.8,
   },
   compare: {
@@ -80,7 +80,7 @@ export const pages = {
     description:
       "How an open-source, self-hosted .NET identity provider compares with commercial identity servers, hosted identity services and building your own.",
     eyebrow: "How Nami compares",
-    updated: "2026-10-09",
+    updated: "2026-12-25",
     priority: 0.7,
   },
   pricing: {
@@ -91,7 +91,7 @@ export const pages = {
     description:
       "The Nami core is free forever under Apache-2.0 with no license keys. Enterprises can talk to us about design partnership, reviews and migration help.",
     eyebrow: "Free forever core",
-    updated: "2026-10-09",
+    updated: "2026-12-25",
     priority: 0.8,
   },
   faq: {
@@ -102,7 +102,7 @@ export const pages = {
     description:
       "Answers about Nami: its license, project status, how it relates to OpenIddict, supported databases, multi-tenancy and moving from other identity servers.",
     eyebrow: "Questions and answers",
-    updated: "2026-10-09",
+    updated: "2026-12-25",
     priority: 0.6,
   },
   blog: {
@@ -111,9 +111,9 @@ export const pages = {
     name: "Blog",
     title: "Blog: building an identity provider for .NET",
     description:
-      "Notes from building Nami in public: identity protocol design, multi-tenancy, key management and the decisions behind an open-source .NET identity provider.",
+      "Notes from building Nami: identity protocol design, multi-tenancy, key management and the decisions behind an open-source .NET identity provider.",
     eyebrow: "From the build",
-    updated: "2026-10-09",
+    updated: "2026-12-25",
     priority: 0.6,
   },
   contact: {

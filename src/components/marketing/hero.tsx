@@ -78,7 +78,7 @@ export function Hero() {
         <div className="min-w-0">
           <Chip>
             <span className="size-1.5 animate-pulse-dot rounded-full bg-wip" aria-hidden />
-            {site.stage} · built in public · Apache-2.0
+            {site.stage} · {site.repoPublic ? "built in public" : "source opens later"} · Apache-2.0
           </Chip>
           <h1 className="mt-6 text-[clamp(2.4rem,5.4vw,4.1rem)] leading-[1.02] font-semibold tracking-[-0.04em] text-balance">
             The <span className="whitespace-nowrap">open-source</span> <span className="text-gradient">identity provider</span> for .NET
